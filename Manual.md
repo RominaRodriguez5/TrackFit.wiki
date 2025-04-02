@@ -1,5 +1,9 @@
 # Manual de Usuario - TrackFit
 
+## Requisitos
+- Java 17 o superior.
+- Un IDE para ejecutar el proyecto.
+
 ## Introducción
 Con este manual se pretende ayudar a inicializar la aplicación **TrackFit** en su máquina anfitriona. 
 
