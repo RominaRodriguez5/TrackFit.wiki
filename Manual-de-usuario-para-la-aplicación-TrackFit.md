@@ -1,0 +1,22 @@
+# Manual de Usuario - TrackFit
+
+## Introducción
+Con este manual se pretende ayudar a inicializar la aplicación **TrackFit** en su máquina anfitriona. 
+
+## Instalación
+1. **Descargar el repositorio**
+Para inicializar necesitaremos descargar el repositorio. Para ello lo haremos a través del medio oficial: [Repositorio GitHub](https://github.com/RominaRodriguez5/TrackFit).
+2. **Configurar base de datos**
+La aplicación está preparada para funcionar con una base de datos **Microsoft SQL Server** hay que tenerlo en cuenta al desplegar la aplicación ya que si usamos otra podría provocar errores en la aplicación. 
+
+	Para configurar nuestra base de datos para trabajar con la aplicación necesitamos configurar el string de conexión en las propiedades de la aplicación, para ello debemos editar el archivo de propiedades ubicado en: **/src/main/resources/properties/application.properties**
+
+	El string debe estar configurado de la siguiente manera:
+	"connectionUrl=jdbc:sqlserver://**«host:port»**;
+	database=**«database»**;
+	user=**«user»**;
+	password=**«password»**;
+	encrypt=true;
+	trustServerCertificate=false;
+	hostNameInCertificate=**«host name in certificate»**;
+	loginTimeout=30;"
