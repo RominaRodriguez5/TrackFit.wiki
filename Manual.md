@@ -24,3 +24,10 @@ La aplicación está preparada para funcionar con una base de datos **Microsoft 
 	trustServerCertificate=false;
 	hostNameInCertificate=**«host name in certificate»**;
 	loginTimeout=30;"
+
+
+
+# Manual de uso - TrackFit
+Una vez instalado en nuestra máquina anfitriona al iniciar nos saldrá la siguiente ventana:
+![image](https://github.com/user-attachments/assets/f0136321-52c7-4036-b767-4ca7c682ff4a)
+Deberemos pulsar en el botón azul para iniciar sesión
