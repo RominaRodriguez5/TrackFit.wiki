@@ -30,4 +30,19 @@ La aplicación está preparada para funcionar con una base de datos **Microsoft 
 # Manual de uso - TrackFit
 Una vez instalado en nuestra máquina anfitriona al iniciar nos saldrá la siguiente ventana:
 ![image](https://github.com/user-attachments/assets/f0136321-52c7-4036-b767-4ca7c682ff4a)
-Deberemos pulsar en el botón azul para iniciar sesión
+
+Deberemos pulsar en el botón azul para iniciar sesión.
+
+Nos saldrán los campos para introducir nuestras credenciales de inicio de sesión las cuales deberemos rellenar con nuestros datos y pulsar el botón ubicado en la parte inferior.
+
+![image](https://github.com/user-attachments/assets/791dd495-db94-4ee4-8d96-dc404a504475)
+
+Desde el mismo menú es posible cambiar el tema de la aplicación a modo oscuro desde el botón de editar ubicado en la parte superior izquierda.
+
+![image](https://github.com/user-attachments/assets/b0a8cece-a16a-40be-9234-832f9e340628)
+
+![image](https://github.com/user-attachments/assets/2dfbbeeb-85ce-4d1b-859a-c9fb2b8a3b1a)
+
+Una vez dentro veremos a los usuarios que tenemos asignados como instructor.
+
+![image](https://github.com/user-attachments/assets/6c66239e-540d-4b76-b303-d44f7cfeb6e9)
