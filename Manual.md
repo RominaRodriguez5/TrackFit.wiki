@@ -85,4 +85,5 @@ Además si seleccionamos alguno de los workouts marcados en el calendario podemo
 
 ![image](https://github.com/user-attachments/assets/3a4faad2-0d38-4b33-9574-f934f544c919)
 
+Este sería el manual básico para el uso de la aplicación TrackFit, como se puede ver es una aplicación bastante intuitiva y fácil de utilizar.
 
